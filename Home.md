@@ -1,4 +1,3 @@
-# Accurator Wiki
 Accurator is a crowdsourcing framework, allowing users to contribute their expert knowledge to cultural heritage collections. Accurator runs on top of the [Cliopatria triple store](https://github.com/ClioPatria/ClioPatria). Having all data modelled according to the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html) and making the system localisable are key design choices in the development of the system.
 
 ## System overview
