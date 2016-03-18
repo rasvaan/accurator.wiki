@@ -3,14 +3,15 @@ Accurator is a crowdsourcing framework, allowing users to contribute their exper
 ## System overview
 The code in this repository is structured as a [cpack](http://cliopatria.swi-prolog.org/cpack_home) with the following folders containing relevant code:
 
-* api - contains a Prolog file with api definitions
-* lib - Prolog files for backend functionality needed by the api
-* rdf - RDF data files with schema definitions, interface labels and domain definitions
-* web - hosted files
-  * css - Bootstrap css and Accurator css files
-  * html - static html pages
-  * img - logo and background images
-  * js - Bootstrap, JQuery and JavaScript files per page for front end logic
+* `api` - contains a Prolog file with api definitions
+* `lib` - Prolog files for backend functionality needed by the api
+* `rdf` - RDF data files with schema definitions, interface labels and domain definitions
+  * `domain` - folder containing files for various domains
+* `web` - hosted files
+  * `css` - Bootstrap css and Accurator css files
+  * `html` - static html pages
+  * `img` - logo, flags and background images
+  * `js` - Bootstrap, JQuery and JavaScript files per page for front end logic
 
 ## Dependencies
 Accurator depends on other cpacks for the following functionality:
