@@ -19,8 +19,6 @@ Accurator depends on other cpacks for the following functionality:
 * [annotation_service](https://github.com/jrvosse/annotation_service) - api for saving annotations
 * [autocompletion](https://github.com/jrvosse/autocompletion) - providing autocompletion functionality in the annotation templates
 * [cluster_search](https://github.com/rasvaan/cluster_search) - search and recommendation algorithm
-* [cluster_search_ui](https://github.com/rasvaan/cluster_search_ui) - front end functionality for search and recommendation
-* [image_annotation](https://github.com/jrvosse/image_annotation) - generating the annotation page using annotation templates
 * [media_cache](https://github.com/ClioPatria/media_cache/graphs/contributors) - caches images from remote servers and resizes when necessary
 * [versioned_graph](https://github.com/jrvosse/versioned_graph) - stores the annotation made in a git repository
 
